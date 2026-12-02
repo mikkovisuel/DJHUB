@@ -1,0 +1,23 @@
+{
+  "name": "djhub",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Gestion de bibliothèque Serato dans le cloud (Cloudflare + Google Drive)",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @djhub/web",
+    "build": "npm run build -w @djhub/web",
+    "test": "npm test -w @djhub/serato",
+    "typecheck": "tsc -p packages/serato && tsc -p apps/web --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "electron-to-chromium": "1.5.496"
+  }
+}

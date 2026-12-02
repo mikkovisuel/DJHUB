@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+*.log
+.env
+.env.*
+.dev.vars
+
+# Ne jamais versionner de données Serato personnelles (le dépôt est public)
+_Serato_/
+database V2
+**/database V2
+*.crate
+*.scrate
+neworder.pref
+fixtures-private/
